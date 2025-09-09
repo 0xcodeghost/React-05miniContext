@@ -3,5 +3,5 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/React-05miniContext/", // for github pages
+  base: "/React-05miniContext", // for github pages
 });
